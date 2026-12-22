@@ -17,7 +17,7 @@ Pour éviter toute documentation en double, chaque page ci-dessous résume l’e
 
 ## Liens principaux
 
-- 📖 **Guide complet sur la vitrine (canonique) :** [Guide utilisateur Freebox Homexa — Forum Domotique](https://xav59213.github.io/forumdomotique/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
+- 📖 **Guide complet sur la vitrine (canonique) :** [Guide utilisateur Freebox Homexa — Forum Domotique](https://xav59213.github.io/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
 - 📂 **Documentation de référence dans le dépôt :** [`docs/Home.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Home.md)
 - 📦 **Dernière version :** [Releases GitHub](https://github.com/XAV59213/freebox_homexa/releases/latest)
 

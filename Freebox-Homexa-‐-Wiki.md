@@ -6,6 +6,6 @@
 
 - **Sommaire du wiki :** [Accueil](Home)
 - **Référence technique détaillée :** [`docs/Home.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Home.md)
-- **Guide complet sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/forumdomotique/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
+- **Guide complet sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
 
 *Projet indépendant, non affilié ni supporté par Free.*

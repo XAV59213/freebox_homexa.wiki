@@ -8,4 +8,4 @@ Toutes les options se règlent depuis **Paramètres → Appareils et services �
 - **Enregistrements TV (PVR)** : activation (désactivé par défaut), marges, qualité, ajustement des répétitions, correspondances de chaînes.
 
 - 📄 **Détail de chaque option (référence complète) :** [`docs/Configuration.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Configuration.md)
-- 📖 **Guide sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/forumdomotique/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
+- 📖 **Guide sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)

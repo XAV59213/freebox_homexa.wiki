@@ -4,4 +4,4 @@
 
 - 📄 **English quick guide:** [`docs/English.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/English.md)
 - 📄 **Full French reference:** [`docs/Home.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Home.md)
-- 📖 **Showcase guide (French):** [Forum Domotique](https://xav59213.github.io/forumdomotique/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
+- 📖 **Showcase guide (French):** [Forum Domotique](https://xav59213.github.io/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)

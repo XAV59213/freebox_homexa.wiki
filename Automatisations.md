@@ -10,4 +10,4 @@ Idées prêtes à adapter dans Home Assistant :
 *Conseil :* ajoutez `not_from: [unavailable, unknown]` sur vos déclencheurs `state` pour éviter un déclenchement lors d’un redémarrage de la box.
 
 - 📄 **Exemples YAML complets :** [`docs/Automatisations.md`](https://github.com/XAV59213/freebox_homexa/blob/main/docs/Automatisations.md)
-- 📖 **Guide sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/forumdomotique/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
+- 📖 **Guide sur la vitrine :** [Guide utilisateur Freebox Homexa](https://xav59213.github.io/sujets/4008-guide-utilisateur-freebox-homexa-de-linstallation-a-lutilisation-v28824/messages.html)
